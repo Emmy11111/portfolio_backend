@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "start": "node index.js",
+    "start": "node init && node index.js",
     "test": "mocha --timeout 10000 --exit",
     "coverage": "nyc --reporter=lcov --reporter=text npm test"
   },
